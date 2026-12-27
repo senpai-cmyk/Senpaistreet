@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080d">
+  <meta name="description" content="SENPAI STREET — anime-inspired streetwear for the ones who wear their story. Explore premium graphic tees, hoodies and accessories.">
+  <title>SENPAI STREET — Wear Your Anime. Own Your Style.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER ₹2,499 <span>✦</span> MADE FOR THE MAIN CHARACTER</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Senpai Street home"><span class="brand-mark">S</span><span>SENPAI<span class="brand-light"> STREET</span><small>ANIME CULTURE / STREET FORM</small></span></a>
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">HOME</a><a href="#shop">SHOP ALL</a><a href="#about">OUR STORY</a><a href="#faq">FAQ</a><a href="#contact">CONTACT</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-btn" href="#wishlist" aria-label="Wishlist">♡<sup id="wishCount">0</sup></a>
+      <a class="icon-btn bag-link" href="#cart" aria-label="Shopping bag">▢<sup id="cartCount">0</sup></a>
+    </div>
+  </header>
+  <section class="search-bar hidden" id="searchBar"><input id="globalSearch" placeholder="Search your next favourite..." aria-label="Search products"><button id="closeSearch" class="text-btn">CLOSE ×</button></section>
+  <main id="app">
+    <section class="hero page" id="home">
+      <div class="hero-noise"></div><div class="hero-copy">
+        <p class="eyebrow"><span></span> THE NEW WAVE OF ANIME STREETWEAR</p>
+        <h1>WEAR YOUR ANIME.<br><em>OWN YOUR STYLE.</em></h1>
+        <p class="hero-sub">Not just merch. A whole attitude. Elevated streetwear inspired by the worlds that made us.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#shop">SHOP THE DROP <span>↗</span></a><a class="under-link" href="#about">DISCOVER OUR WORLD ↗</a></div>
+        <div class="hero-meta"><span>01 / 03</span><span class="meta-line"></span><span>BUILT FOR THE BOLD</span></div>
+      </div>
+      <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-kanji">個<br>性</div><div class="hero-product"><div class="hoodie-shape"><div class="hood"> </div><div class="hoodie-print">夜<br><small>AFTER DARK</small></div></div></div><div class="vertical-note">TOKYO AFTER HOURS — VOL. 01</div><div class="hero-stamp">SS<br><small>EST. MMXXIV</small></div></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span>↓</span><span>INDEPENDENT STREET CULTURE</span></div>
+    </section>
+    <section class="ticker"><div>OWN YOUR STORY <b>✳</b> BREAK THE FRAME <b>✳</b> FIND YOUR FORM <b>✳</b> OWN YOUR STORY <b>✳</b> BREAK THE FRAME <b>✳</b></div></section>
+    <section class="section collections"><div class="section-head"><div><p class="eyebrow">CURATED FOR YOUR ALTER EGO</p><h2>FIND YOUR <em>UNIVERSE.</em></h2></div><a class="under-link" href="#shop">VIEW ALL COLLECTIONS ↗</a></div>
+      <div class="collection-grid">
+        <a class="collection-card collection-one" href="#shop" data-filter="Hoodies"><span class="collection-index">01 / LAYER UP</span><strong>THE<br>HOODIE<br>CHAPTER</strong><span class="collection-cta">EXPLORE ↗</span></a>
+        <a class="collection-card collection-two" href="#shop" data-filter="Tees"><span class="collection-index">02 / MAKE A STATEMENT</span><strong>GRAPHIC<br>TEES</strong><span class="collection-cta">EXPLORE ↗</span></a>
+        <a class="collection-card collection-three" href="#shop" data-filter="Accessories"><span class="collection-index">03 / DETAILS MATTER</span><strong>THE<br>EXTRAS</strong><span class="collection-cta">EXPLORE ↗</span></a>
+      </div>
+    </section>
+    <section class="section product-section" id="featured"><div class="section-head"><div><p class="eyebrow">THE COMMUNITY HAS SPOKEN</p><h2>BEST <em>SELLERS.</em></h2></div><a class="under-link" href="#shop">SHOP ALL PRODUCTS ↗</a></div><div class="product-grid" id="bestSellerGrid"></div></section>
+    <section class="promo"><div class="promo-symbol">零</div><div><p class="eyebrow">DROP 001 / LIMITED RUN</p><h2>YOUR NEXT<br><em>FAVOURITE FIT.</em></h2><p>Small-batch pieces. Big main-character energy.</p><a class="button button-light" href="#shop">EXPLORE THE DROP ↗</a></div><div class="promo-side">NO ORDINARY UNIFORM<br><span>SENPAI STREET / 001</span></div></section>
+    <section class="section product-section"><div class="section-head"><div><p class="eyebrow">FRESH FROM THE WORKSHOP</p><h2>NEW <em>ARRIVALS.</em></h2></div><span class="muted">JUST LANDED — DON'T SLEEP</span></div><div class="product-grid" id="newArrivalGrid"></div></section>
+    <section class="reviews section"><p class="eyebrow">REAL PEOPLE. REAL ROTATION.</p><h2>THE STREET <em>APPROVES.</em></h2><div class="review-grid"><article><div class="stars">★★★★★</div><p>“The print quality is unreal. Feels like a piece from a label, not just anime merch.”</p><b>— ARJUN K.</b><small>VERIFIED CUSTOMER</small></article><article><div class="stars">★★★★★</div><p>“Fit is clean, fabric feels premium, and the packaging was a whole experience.”</p><b>— RIYA S.</b><small>VERIFIED CUSTOMER</small></article><article><div class="stars">★★★★★</div><p>“Finally something subtle enough to wear every day but still full of personality.”</p><b>— DEV M.</b><small>VERIFIED CUSTOMER</small></article></div></section>
+    <section class="newsletter"><div><p class="eyebrow">DON'T MISS THE NEXT DROP</p><h2>GET IN <em>THE LOOP.</em></h2><p>Early access, exclusive drops and 10% off your first order.</p></div><form id="newsletterForm"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" required placeholder="YOUR EMAIL ADDRESS"><button class="button button-primary">JOIN THE LIST ↗</button><small id="newsletterMessage">NO SPAM. JUST GOOD TASTE.</small></form></section>
+    <section class="section about-preview" id="about"><div class="about-mark">SS<span> / 001</span></div><div><p class="eyebrow">MORE THAN MERCH. IT'S A MINDSET.</p><h2>BUILT FROM<br><em>THE CULTURE.</em></h2><p>SENPAI STREET lives at the intersection of anime, art and everyday street culture. We create wearable statements for people who carry their favourite worlds with them.</p><a class="under-link" href="#contact">GET TO KNOW US ↗</a></div></section>
+    <section class="section faq-section" id="faq"><div class="section-head"><div><p class="eyebrow">GOOD TO KNOW</p><h2>THE <em>DETAILS.</em></h2></div></div><div class="faq-list"><details><summary>How long does delivery take?<span>＋</span></summary><p>Orders are typically dispatched in 1–3 business days. Delivery timelines depend on your location and will be shared at checkout.</p></details><details><summary>Can I exchange a size?<span>＋</span></summary><p>Size exchanges are supported for eligible unworn items within the stated return window. Contact our team with your order number.</p></details><details><summary>How do I track my order?<span>＋</span></summary><p>Use the Track Order link in the footer and enter your order number and email address. Tracking becomes available once your order ships.</p></details><details><summary>Are the products officially licensed?<span>＋</span></summary><p>Product listings should clearly identify the artwork and licensing status. Check each product page for its specific details.</p></details></div></section>
+    <section class="contact-strip" id="contact"><div><p class="eyebrow">LET'S TALK STREET CULTURE</p><h2>WE'RE ALL <em>EARS.</em></h2><p>Questions, collabs or just want to say what's up?</p></div><a class="button button-primary" href="mailto:hello@senpaistreet.com">SAY KONNICHIWA ↗</a></section>
+  </main>
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SENPAI<span class="brand-light"> STREET</span><small>ANIME CULTURE / STREET FORM</small></span></a><p>WEAR YOUR ANIME.<br>OWN YOUR STYLE.</p></div><div class="footer-links"><div><b>EXPLORE</b><a href="#shop">Shop all</a><a href="#about">Our story</a><a href="#faq">FAQ</a></div><div><b>SUPPORT</b><a href="#contact">Contact us</a><a href="#track">Track order</a><a href="#contact">Shipping & returns</a></div><div><b>FOLLOW THE SIGNAL</b><a href="#" aria-label="Instagram">Instagram ↗</a><a href="#" aria-label="Pinterest">Pinterest ↗</a><a href="https://wa.me/919999999999" target="_blank" rel="noreferrer">WhatsApp ↗</a></div><div class="footer-track" id="track"><b>TRACK YOUR ORDER</b><form id="trackForm"><input id="trackNumber" placeholder="ORDER NUMBER" required><button>TRACK ↗</button></form><small id="trackMessage">Tracking demo — connect your fulfilment provider to activate.</small></div></div><div class="footer-bottom"><span>© 2026 SENPAI STREET. ALL RIGHTS RESERVED.</span><span>MADE FOR THE MAIN CHARACTER.</span><a href="#home">BACK TO TOP ↑</a></div></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-label="Product details"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
